@@ -1,0 +1,49 @@
+# AWS VPC Peering Project
+
+## Project Overview
+
+This project demonstrates how to connect two separate Amazon Virtual Private Clouds (VPCs) using VPC Peering.
+
+The project uses private EC2 instances, custom route tables, security groups and a Bastion Host.
+
+## Architecture
+
+### VPC A
+- CIDR: 10.10.0.0/16
+- Public Subnet: 10.10.1.0/24
+- Private Subnet: 10.10.2.0/24
+- Bastion Host: 10.10.1.10
+- App-A: 10.10.2.10
+
+### VPC B
+- CIDR: 10.20.0.0/16
+- Private Subnet: 10.20.1.0/24
+- App-B: 10.20.1.10
+
+## AWS Services
+
+- Amazon VPC
+- Amazon EC2
+- VPC Peering
+- Internet Gateway
+- Route Tables
+- Security Groups
+- Network ACLs
+- AWS CloudTrail
+
+## AWS Region
+
+Asia Pacific (Mumbai) - ap-south-1
+
+## Project Objective
+
+Establish private communication between two VPCs while keeping application instances without public IPv4 addresses.
+
+## Current Status
+
+- VPCs created.
+- Subnets configured.
+- VPC Peering active.
+- Route tables configured.
+- EC2 instances launched.
+- Bastion SSH connectivity troubleshooting in progress.
